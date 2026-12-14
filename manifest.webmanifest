@@ -1,0 +1,15 @@
+{
+  "name": "Calculadora antihipertensiva IV",
+  "short_name": "Antihipertensivos",
+  "description": "Dosis y velocidad de infusión: esmolol, nitroglicerina, labetalol, nitroprusiato e hidralazina",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07080d",
+  "theme_color": "#07080d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
